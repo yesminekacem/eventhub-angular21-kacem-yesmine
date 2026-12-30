@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <rect width="640" height="360" fill="#6b3f87"/>
+  <circle cx="120" cy="330" r="150" fill="#fff" opacity=".1"/>
+  <circle cx="520" cy="50" r="110" fill="#fff" opacity=".1"/>
+  <text x="320" y="225" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="130" font-weight="700" fill="#fff">AI</text>
+</svg>
